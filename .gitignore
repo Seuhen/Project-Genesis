@@ -32,12 +32,14 @@ compile_commands.json
 *.exp
 *.dylib
 
-# Runtime data created by playing (not source). Reference samples are kept
-# under GUI/docs/samples/ and are NOT ignored.
-/TUI/saves/
-/GUI/saves/
-/GUI/genesis_settings.cfg
-/TUI/genesis_settings.cfg
+# Runtime data created by playing (not source).
+# Both TUI and GUI use the repository-root saves directory.
+# Reference samples under GUI/docs/samples/ are NOT ignored.
+saves/
+genesis_settings.cfg
+settings.json
+
+# Logs
 /*.log
 /TUI/*.log
 /GUI/*.log
