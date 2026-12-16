@@ -1,0 +1,46 @@
+GENESIS_SAVE 2
+name Codd
+meta 462 1796809010 7 15
+loc Village Square
+hotbar 0 0 0 0 0 0
+seed 1796806628
+pos 52.2558 44.5538 0
+vitals 105 105 124
+time 465.251 190.286
+xp 166 35 155 56 48 115 0 0
+equip 20 0 0 0
+stats 2 0 7 2
+visited 1 1 1 1 1 1 1 0 1 0 0 0 0
+item 2 4
+item 1 16
+item 6 10
+item 7 4
+item 8 4
+item 9 2
+recipe 1
+recipe 2
+recipe 3
+recipe 4
+recipe 6
+recipe 8
+recipe 9
+recipe 15
+recipe 16
+recipe 17
+seen 7
+seen 8
+seen 9
+seen 20
+seen 1
+seen 2
+seen 4
+seen 6
+regen 48 21 26.9253
+regen 46 22 29.1428
+regen 56 27 48.6886
+regen 51 25 51.6891
+regen 50 24 53.756
+regen 50 22 55.7245
+regen 47 21 58.226
+activeseed 0
+end

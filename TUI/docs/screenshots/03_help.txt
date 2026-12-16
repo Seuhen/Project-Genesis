@@ -1,0 +1,35 @@
+GENESIS | Brackenvale | Turn 0 | Coins 30                                                                               
+Chapter: I. The Newcomer | Position: 16,10 | Seed: 42                                                                   
+╔═══════════════════════════════════════════════════════════╔══════════════════════════════════════════════════════════╗
+║Brackenvale | 40x20 | Unicode                              ║Help                                                      ║
+║                                                           ║> WASD / arrows: move and cross regional roads            ║
+║                                                           ║  E: first available nearby resource                      ║
+║   ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║  G: choose a nearby resource                             ║
+║   ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║  T: talk or inspect the adjacent site                    ║
+║   ⋅ ⋅ ▴ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║  B: market beside Mira, Rowan, Tamsin or Elin            ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ⊡ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ║  M: regional map and quest                               ║
+║   ▴ ⋔ ▴ ⋔ ░ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║  X / F2: live DSA Inspector                              ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ║  .: wait one turn                                        ║
+║   ⋅ ⋔ ⋒ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ║  R: toggle west gate route (Brackenvale)                 ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ║  U: toggle Unicode / ASCII                               ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⚒ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ☻ ⋅ ⋅ ⋅ ⧉ ⧉ ⊡ ⧉ ⧉ ⧉ ⋅ ⋅ ║  I: inventory and equipment | J: recipe journal          ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⁕ ⋯ ⁂ ▴ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ║  Tab in the journal: resource field guide                ║
+║   → ⋯ ⋯ ⋯ ⊡ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ♙ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ║  H: action history | C: crafting                         ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ✿ ⬥ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ║  F5: save | F9: load | ?: help                           ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⊡ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⊡ ⧉ ⧉ ⧉ ⋅ ⋅ ║  Arrows or Page Up/Down: browse                          ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ║  Tab: world/sidebar focus or market tab                  ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ║  Esc: back | Q: confirm quit                             ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║Rows 1-17 of 17                                           ║
+║   ⋅ ⋅ ▴ ⋒ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ⊡ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ║                                                          ║
+║   ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║                                                          ║
+║   ⋅ ▴ ⋔ ⋔ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║                                                          ║
+║   ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ → ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║                                                          ║
+║                                                           ║                                                          ║
+║                                                           ║                                                          ║
+║                                                           ║                                                          ║
+╚═══════════════════════════════════════════════════════════╚══════════════════════════════════════════════════════════╝
+Log: New adventure. Press ? for controls, then speak to Mira with T.                                                    
+No actions recorded.                                                                                                    
+                                                                                                                        
+Up/Down: browse | PgUp/PgDn: page                                                                                       
+Esc: close                                                                                                              

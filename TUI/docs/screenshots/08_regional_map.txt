@@ -1,0 +1,35 @@
+GENESIS | Brackenvale | Turn 0 | Coins 30                                                                               
+Chapter: I. The Newcomer | Position: 16,10 | Seed: 42                                                                   
+╔═══════════════════════════════════════════════════════════╔══════════════════════════════════════════════════════════╗
+║Brackenvale | 40x20 | Unicode                              ║Regional map | I. The Newcomer                            ║
+║                                                           ║> Brackenvale                                             ║
+║                                                           ║  Elderwood Forest (unknown)                              ║
+║   ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║  Stonefall Quarry (unknown)                              ║
+║   ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║  Silvermere Lakeside (unknown)                           ║
+║   ⋅ ⋅ ▴ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║  Forgotten Ruins (unknown)                               ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ⊡ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ║Rows 1-5 of 5                                             ║
+║   ▴ ⋔ ▴ ⋔ ░ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║Brackenvale (you are here)                                ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ║Discovered.                                               ║
+║   ⋅ ⋔ ⋒ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ║Road: Silvermere Lakeside                                 ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ║Road: Stonefall Quarry                                    ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⚒ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ☻ ⋅ ⋅ ⋅ ⧉ ⧉ ⊡ ⧉ ⧉ ⧉ ⋅ ⋅ ║Road: Elderwood Forest                                    ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⁕ ⋯ ⁂ ▴ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ║Sites known: 0/2                                          ║
+║   → ⋯ ⋯ ⋯ ⊡ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ♙ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ║Roads: 3 | I. The Newcomer                                ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ✿ ⬥ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ║Quest: Talk to Mira just north of the crossroads.         ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⊡ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⊡ ⧉ ⧉ ⧉ ⋅ ⋅ ║                                                          ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ║                                                          ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ║                                                          ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║                                                          ║
+║   ⋅ ⋅ ▴ ⋒ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ⊡ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ║                                                          ║
+║   ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║                                                          ║
+║   ⋅ ▴ ⋔ ⋔ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║                                                          ║
+║   ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ → ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║                                                          ║
+║                                                           ║                                                          ║
+║                                                           ║                                                          ║
+║                                                           ║                                                          ║
+╚═══════════════════════════════════════════════════════════╚══════════════════════════════════════════════════════════╝
+Log: New adventure. Press ? for controls, then speak to Mira with T.                                                    
+No actions recorded.                                                                                                    
+                                                                                                                        
+Up/Down: region                                                                                                         
+Esc: close                                                                                                              

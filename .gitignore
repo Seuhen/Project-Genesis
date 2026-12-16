@@ -1,0 +1,53 @@
+# ---- Project Genesis root .gitignore ------------------------------------
+# Each implementation is built out-of-tree or in its own build directory.
+# Nothing below ignores source, assets, documentation, tests or third_party.
+
+# Build output (any depth)
+build/
+build-*/
+cmake-build-*/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+_deps/
+.ninja_deps
+.ninja_log
+build.ninja
+compile_commands.json
+
+# Compiled artefacts. (Vendored third_party sources are unaffected: they
+# contain no binaries. Release packages are distributed separately.)
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.dylib
+
+# Runtime data created by playing (not source). Reference samples are kept
+# under GUI/docs/samples/ and are NOT ignored.
+/TUI/saves/
+/GUI/saves/
+/GUI/genesis_settings.cfg
+/TUI/genesis_settings.cfg
+/*.log
+/TUI/*.log
+/GUI/*.log
+/logs/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

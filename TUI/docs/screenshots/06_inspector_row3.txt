@@ -1,0 +1,35 @@
+GENESIS | Brackenvale | Turn 0 | Coins 30                                                                               
+Chapter: I. The Newcomer | Position: 16,10 | Seed: 42                                                                   
+╔═══════════════════════════════════════════════════════════╔══════════════════════════════════════════════════════════╗
+║Brackenvale | 40x20 | Unicode                              ║DSA Inspector | live engine state                         ║
+║                                                           ║  Recipe BST | 33 nodes                                   ║
+║                                                           ║  Ingredient hash | 33/53 slots                           ║
+║   ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║> Inventory list | 0 nodes                                ║
+║   ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║  Action stack | 0/64                                     ║
+║   ⋅ ⋅ ▴ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║  Event queue | 0 pending                                 ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ⊡ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ║  Regional graph                                          ║
+║   ▴ ⋔ ▴ ⋔ ░ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║  Tile graph and BFS                                      ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ║  Skills and economy                                      ║
+║   ⋅ ⋔ ⋒ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ║Rows 1-8 of 8                                             ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ║Storage: manually linked list of item stacks.             ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⚒ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ☻ ⋅ ⋅ ⋅ ⧉ ⧉ ⊡ ⧉ ⧉ ⧉ ⋅ ⋅ ║Distinct items: 0 | Total units: 0                        ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⁕ ⋯ ⁂ ▴ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ║Find/add/remove: O(n) for n distinct items.               ║
+║   → ⋯ ⋯ ⋯ ⊡ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ♙ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ║One allocation per new item; nodes are freed by the list  ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ✿ ⬥ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ║destructor.                                               ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⊡ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⊡ ⧉ ⧉ ⧉ ⋅ ⋅ ║                                                          ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ║                                                          ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ║                                                          ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║                                                          ║
+║   ⋅ ⋅ ▴ ⋒ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ⊡ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ░ ║                                                          ║
+║   ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║                                                          ║
+║   ⋅ ▴ ⋔ ⋔ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║                                                          ║
+║   ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ → ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ║                                                          ║
+║                                                           ║                                                          ║
+║                                                           ║                                                          ║
+║                                                           ║                                                          ║
+╚═══════════════════════════════════════════════════════════╚══════════════════════════════════════════════════════════╝
+Log: New adventure. Press ? for controls, then speak to Mira with T.                                                    
+No actions recorded.                                                                                                    
+                                                                                                                        
+Up/Down: structure | PgUp/PgDn: page                                                                                    
+Esc: close                                                                                                              

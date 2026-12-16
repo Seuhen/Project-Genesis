@@ -1,0 +1,24 @@
+GENESIS | Brackenvale | Turn 2 | Coins 24                   
+Chapter: I. The Newcomer | Position: 16,9 | Seed: 42        
+╔══════════════════════════════════════════════════════════╗
+║Brackenvale | 29x9 | Unicode                              ║
+║⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ░ ⋅ ⋅ ║
+║⋒ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ░ ⋅ ⋅ ║
+║⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ░ ⋅ ⋅ ║
+║⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⚒ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ☻ ⋅ ⋅ ⋅ ⧉ ⧉ ⊡ ⧉ ⧉ ⧉ ⋅ ⋅ ░ ⋅ ⋅ ║
+║⋅ ⋅ ░ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⁕.♙ ⁂ ▴ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ║
+║⋯ ⋯ ⊡ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⊡ ⋯ ⋯ ║
+║⋅ ⋅ ░ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ✿ ⬥ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ║
+║⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⊡ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⊡ ⧉ ⧉ ⧉ ⋅ ⋅ ░ ⋅ ⋅ ║
+║⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ░ ⋅ ⋅ ║
+╚══════════════════════════════════════════════════════════╝
+Brackenvale | I. The Newcomer                               
+Quest: Craft and equip an axe. Pine and granite flank...    
+Coins: 24 | Newcomer                                        
+Pouch: Chamomile x1                                         
+E target: Wild Berries (east) | west: Chamomile (depl...    
+Log: Saved to saves/genesis-terminal.genesis                
+Turn 2: gathered Chamomile x1                               
+Turn 1: moved north                                         
+WASD Move | E Gather | T Talk | . Wait                      
+I Bag | C Craft | J Book | ? Help                           

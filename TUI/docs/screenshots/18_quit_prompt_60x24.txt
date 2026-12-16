@@ -1,0 +1,24 @@
+GENESIS | Brackenvale | Turn 2 | Coins 24                   
+Chapter: I. The Newcomer | Position: 16,9 | Seed: 42        
+╔═══════════╔══════════════════════════════════════════════╗
+║Brackenvale║Quit Genesis?                                 ║
+║⋅ ⋅ ░ ⋅ ⋅ ⧉║The session will end. Save with F5 first if   ║
+║⋒ ⋅ ░ ⋅ ⋅ ⧉║you want to continue later.                   ║
+║⋅ ⋅ ░ ⋅ ⋅ ⧉║                                              ║
+║⋅ ⋅ ░ ⋅ ⋅ ⧉║                                              ║
+║⋅ ⋅ ░ ⋅ ⋅ ⋅║                                              ║
+║⋯ ⋯ ⊡ ⋯ ⋯ ⋯║                                              ║
+║⋅ ⋅ ░ ⋅ ⋅ ⋅║                                              ║
+║⋅ ⋅ ░ ⋅ ⋅ ⧉║                                              ║
+║⋅ ⋅ ░ ⋅ ⋅ ⧉║                                              ║
+╚═══════════╣                                              ║
+Brackenvale ║                                              ║
+Quest: Craft║                                              ║
+Coins: 24 | ║                                              ║
+Pouch: Chamo║                                              ║
+E target: Wi╚══════════════════════════════════════════════╝
+Log: Saved to saves/genesis-terminal.genesis                
+Turn 2: gathered Chamomile x1                               
+Turn 1: moved north                                         
+Y: confirm | N/Esc: cancel                                  
+                                                            

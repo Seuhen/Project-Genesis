@@ -1,0 +1,35 @@
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                        GENESIS                                                         
+                                          A Data Structures-Driven Sandbox RPG                                          
+                                            Academic Edition 2.0 | Terminal                                             
+                                                                                                                        
+                                               > New adventure                                                          
+                                                 Continue saved adventure                                               
+                                                 Quit                                                                   
+                                                                                                                        
+                                                                                                                        
+                                          Save: saves/genesis-terminal.genesis                                          
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                       Up/Down select | Enter confirm | Esc quit                                        
