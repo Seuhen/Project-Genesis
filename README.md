@@ -2,7 +2,7 @@
 
 A classless fantasy sandbox RPG, built twice.
 
-**Repository:** `[GITHUB_REPOSITORY_URL]` *(placeholder, not yet published)*
+**Repository:** `https://github.com/Seuhen/Project-Genesis`
 
 Project Genesis is the final lab project for **CSC211 — Data Structures and Algorithms**. This repository holds **two independent implementations** of the same game concept, kept side by side and deliberately not merged:
 
@@ -53,19 +53,27 @@ Project_Genesis/
 
 ## Quick build
 
-```bash
-# TUI (no network needed)
-cmake -S TUI -B TUI/build -G Ninja -DCMAKE_BUILD_TYPE=Release && cmake --build TUI/build && ctest --test-dir TUI/build
+Run these commands from the **repository root** (`Project_Genesis/`). They assume the required compiler, CMake and build tools are installed; see the [build guide](docs/BUILD_GUIDE.md) for setup instructions.
 
-# GUI (downloads Raylib 5.5 on first configure)
-cmake -S GUI -B GUI/build -G Ninja -DCMAKE_BUILD_TYPE=Release && cmake --build GUI/build && ctest --test-dir GUI/build
+```bash
+# Build TUI
+cmake -S TUI -B TUI/build -G Ninja -DCMAKE_BUILD_TYPE=Release
+cmake --build TUI/build --parallel
+ctest --test-dir TUI/build --output-on-failure
+.\TUI\build\genesis.exe --seed 42
+
+# Build GUI
+cmake -S GUI -B GUI/build -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release
+cmake --build GUI/build --parallel
+ctest --test-dir GUI/build --output-on-failure
+.\GUI\build\genesis.exe
 ```
 
 There is intentionally no top-level CMake project. Each implementation builds on its own.
 
 ## Status and open items
 
-Fresh verification on Linux (GCC 13.3): both build, TUI passes 19/19 suites and a 21-check scripted run of the real terminal program, GUI passes 371/371 checks and launches under a virtual display. Windows executables were cross-compiled but **could not be run** in the verification environment. Details and limits: [FINAL_VERIFICATION.md](FINAL_VERIFICATION.md).
+Both implementations have been built and tested on Linux during consolidation. The TUI passed 19/19 test suites and a 21-check scripted run of the real terminal program; the GUI passed 371/371 checks and launched under a virtual display. The authors also manually launched and tested both Windows release packages. Details and verification limits are recorded in [FINAL_VERIFICATION.md](FINAL_VERIFICATION.md).
 
 ## Licence
 
