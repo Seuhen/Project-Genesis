@@ -7,7 +7,7 @@ What was actually verified during the consolidation run, what was verified after
 
 The finished repository was copied to a clean directory (as if freshly extracted from the source ZIP), and the consolidation checks below were run **from scratch in that copy**: configure, build, test, and run.
 
-The Linux results and Windows cross-build results in this document refer to that consolidation run. The Windows release packages were also manually launched and tested by the authors afterward, on a Windows machine. That later testing is documented separately in Section 3.3.
+The Linux results and Windows cross-build results in this document refer to that consolidation run. The Windows release packages were also manually launched and tested by the authors afterward, on a Windows machine. That later testing is documented separately in Section 3.3. Section 8 is a later shortcut-update addendum with its own dated Windows checks.
 
 | | |
 |---|---|
@@ -31,7 +31,7 @@ The Linux results and Windows cross-build results in this document refer to that
 | Variant build | **Pass**: classic-only (`GENESIS_CLASSIC_ONLY=ON`), 43 targets, 0 warnings, tests pass | **Pass**: tests only (`GENESIS_BUILD_GAME=OFF`), no Raylib, no network |
 | Runtime launch (Linux) | **Pass**: real full-screen binary in a pseudo-terminal, **21 of 21** scripted checks; classic mode with redirected input exits 0 | **Pass**: `--selftest` under Xvfb opened a window on llvmpipe, loaded both fonts, wrote 35 screenshots, exit 0 |
 | Asset loading | n/a (no assets) | **Pass** (both fonts from `assets/fonts/`; seen in the log) |
-| Save / load | **Pass**: F5 writes format 3 (file inspected: version, turn and coins correct); Continue restores 24 coins; F9 accepted; plus the persistence suite | **Pass** via the save/load and save-management test groups; not exercised through the UI during the consolidation run |
+| Save / load | **Pass**: F5 writes format 3 (file inspected: version, turn and coins correct); Continue restores 24 coins; F9 accepted; plus the persistence suite. (The shortcuts were later changed to K/L; see Section 8.) | **Pass** via the save/load and save-management test groups; not exercised through the UI during the consolidation run |
 | Windows build (cross, MinGW-w64) | **Built**: 127 targets, 0 warnings; imports only `KERNEL32.dll`, `msvcrt.dll` | **Built**: 41 targets, 0 project warnings; imports `GDI32`, `KERNEL32`, `SHELL32`, `USER32`, `WINMM`, `msvcrt` |
 | Windows release-package launch | **Pass**: authors later manually launched and tested the supplied Windows release package | **Pass**: authors later manually launched and tested the supplied Windows release package |
 | Manual gameplay | **Briefly tested** by the authors after consolidation; not a complete campaign playthrough | **Briefly tested** by the authors after consolidation; not a complete campaign playthrough |
@@ -119,3 +119,16 @@ You **may not** say:
 * That either game was played through from beginning to end.
 * That performance or game balance was comprehensively tested.
 * That the original, unmodified TUI source builds with GCC 13.
+
+## 8. Addendum: K/L save/load shortcut update (December 16, 2026)
+
+After the consolidation run, the full-screen TUI's conflicting F5/F9 save/load shortcuts were replaced by **K** (save) and **L** (load), case-insensitive. The save path (the single `saves/genesis-terminal.genesis` slot), format 3 and v1/v2 import behavior are unchanged. This addendum is separate from the historical consolidation results above.
+
+Checked on this Windows host (MSYS2 UCRT64 GCC 16.2.0, CMake 4.4.3, Ninja 1.13.2; Release configuration in `TUI/build`):
+
+* Fresh Release build succeeded (127 targets).
+* `ctest --test-dir TUI/build --output-on-failure` passed; `genesis_tests.exe` reports "All 19 suites passed", including new presentation/panel checks for K/L mapping, non-collision with existing commands, help text and the quit prompt.
+* `python TUI/tests/windows_tui_smoke.py TUI/build/genesis.exe` passed through a real Windows pseudo-console: help listed the K/L bindings; K saved format 3 with a `catalogue` line; after a second session loaded Turn 2, moved to Turn 3 and pressed L, it restored Turn 2.
+* VS Code 1.151.0 integrated terminal on Windows (isolated temporary profile and workspace, PowerShell integrated terminal, panel maximized to at least 42×20, renderer-level key events sent through the Chrome DevTools Protocol): K saved at turn 0 and at turn 1 after W; after S, L restored the turn-1 save (confirmed by a following K save); help showed `K: save | L: load | ?: help`; the quit prompt showed `Save with K first`; the save header remained `GENESIS 3` with its `catalogue` line. This exercised VS Code's keybinding layer and integrated terminal, though not a physical keyboard.
+
+Not verified by this update: the updated `TUI/tests/linux_pty_capture.py` was not executed (no Linux environment or WSL is installed on this host); physical-keyboard use in VS Code or standalone terminals (including user keybindings/extensions), other terminals/platforms, the physical Windows console, and a long campaign save/load remain unverified. The changed help and quit-prompt screenshots (`TUI/docs/screenshots/03_help.*` and `18_quit_prompt_60x24.*`) were re-captured from the updated Windows executable using `pywinpty` with a `pyte` screen buffer.

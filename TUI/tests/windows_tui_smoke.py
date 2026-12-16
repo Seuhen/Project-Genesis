@@ -88,7 +88,7 @@ class Console:
 
 def read_save(directory):
     slot = Path(directory) / "saves" / "genesis-terminal.genesis"
-    require(slot.exists(), "F5 wrote saves/genesis-terminal.genesis")
+    require(slot.exists(), "K wrote saves/genesis-terminal.genesis")
     saved = slot.read_text(encoding="ascii")
     require(saved.startswith("GENESIS 3\n"), "The terminal slot uses save version 3")
     require("\neconomy " in saved and "\nmarket" in saved, "The save stores the economy block")
@@ -112,6 +112,7 @@ def first_run(executable, directory):
 
         console.key("?")
         console.wait_for("talk or inspect")
+        console.wait_for("K: save | L: load")
         console.key("\x1b")
         console.key("x")
         console.wait_for("DSA Inspector")
@@ -165,7 +166,7 @@ def first_run(executable, directory):
         console.wait_for("Regrows in 8 turns.")
         console.key("\x1b")
 
-        console.key("\x1b[15~", delay=0.8)  # F5
+        console.key("k", delay=0.8)  # K saves.
         console.wait_for("Saved to")
         turn, coins, saved = read_save(directory)
         require(turn == 2, f"Moving to Mira and gathering advanced exactly two turns, saved {turn}")
@@ -178,6 +179,7 @@ def first_run(executable, directory):
         console.key("q")
         console.wait_for("Quit Genesis")
         console.wait_for("The session will end.")
+        console.wait_for("Save with K first")
         console.wait_for("continue later.")
         console.key("n")
         require(not console.exited(), "A narrow quit prompt wraps without leaving the screen")
@@ -207,8 +209,12 @@ def second_run(executable, directory):
         console.key("\x1b[B", "\r")  # Down, Enter: Continue.
         console.wait_for("Loaded", 10)
         console.wait_for("Turn 2")
-        console.key("\x1b[20~", delay=0.8)  # F9: reload the slot.
-        console.wait_for("Loaded")
+        console.key("s", delay=0.6)  # Leave the saved position and advance a turn.
+        console.wait_for("Turn 3")
+        reload_mark = console.mark()
+        console.key("l", delay=0.8)  # L reloads the slot.
+        console.wait_for("at turn 2.", start=reload_mark)
+        console.wait_for("Turn 2", start=reload_mark)
         console.key("j")
         console.wait_for("Known recipe journal")
         console.key("\t")

@@ -72,6 +72,15 @@ std::optional<game::Direction> movement_direction(Command command)
     }
 }
 
+SaveLoadAction save_load_action(char key)
+{
+    switch (std::tolower(static_cast<unsigned char>(key))) {
+    case 'k': return SaveLoadAction::Save;
+    case 'l': return SaveLoadAction::Load;
+    default: return SaveLoadAction::None;
+    }
+}
+
 namespace {
 
 TileAppearance terrain_appearance(game::Tile terrain)

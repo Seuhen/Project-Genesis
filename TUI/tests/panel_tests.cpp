@@ -294,8 +294,25 @@ void test_scroll_and_quit(TestChecks& checks)
                       && session.game.turn() == 20, "only confirmation quits, even below minimum size");
     checks.expect(panel_character('C') == Key::Craft && panel_character('i') == Key::Inventory
                       && panel_character('j') == Key::Journal && panel_character('h') == Key::History
+                      && panel_character('k') == Key::None && panel_character('l') == Key::None
                       && panel_character('w') == Key::None && panel_character('.') == Key::None,
-                  "panel keys do not map world movement or waiting");
+                  "panel keys do not map world movement, waiting or save/load shortcuts");
+}
+
+void test_help_bindings(TestChecks& checks)
+{
+    using Key = PanelKey;
+    Session session;
+    session.keys({Key::Help});
+    const auto help = panel_content(session.game, session.panel);
+    checks.expect(session.panel.active == Panel::Help && has_row(help, "K: save | L: load | ?: help")
+                      && !has_row(help, "F5") && !has_row(help, "F9"),
+                  "help lists the K and L save/load shortcuts");
+    session.panel.quit_prompt = true;
+    const auto quit = panel_content(session.game, session.panel);
+    checks.expect(!quit.details.empty() && quit.details.front().find("Save with K first") != std::string::npos
+                      && quit.details.front().find("F5") == std::string::npos,
+                  "the quit prompt recommends the current save shortcut");
 }
 
 void test_field_guide(TestChecks& checks)
@@ -357,6 +374,7 @@ int run_panel_suite()
     test_adventure_panels(checks);
     test_classic_panel_guard(checks);
     test_scroll_and_quit(checks);
+    test_help_bindings(checks);
     test_field_guide(checks);
     test_quit_wrap(checks);
     return checks.finish("Interactive panels");

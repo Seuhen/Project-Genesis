@@ -629,7 +629,7 @@ PanelContent help_content()
         {"R: toggle west gate route (Brackenvale)"}, {"U: toggle Unicode / ASCII"},
         {"I: inventory and equipment | J: recipe journal"}, {"Tab in the journal: resource field guide"},
         {"H: action history | C: crafting"},
-        {"F5: save | F9: load | ?: help"}, {"Arrows or Page Up/Down: browse"},
+        {"K: save | L: load | ?: help"}, {"Arrows or Page Up/Down: browse"},
         {"Tab: world/sidebar focus or market tab"}, {"Esc: back | Q: confirm quit"}
     }, {}};
 }
@@ -709,7 +709,7 @@ PanelContent panel_content(const game::Game& game, const PanelState& state, bool
 {
     PanelContent content;
     if (state.quit_prompt) {
-        return {"Quit Genesis?", {}, {"The session will end. Save with F5 first if you want to continue later."}};
+        return {"Quit Genesis?", {}, {"The session will end. Save with K first if you want to continue later."}};
     }
     if (state.pending_trade) {
         return trade_confirmation(game, state);

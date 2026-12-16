@@ -21,7 +21,7 @@ Status legend: ✔ covered by automated tests in this repository; ◐ implemente
 | Economy | ✔ | Four merchants (Mira, Rowan, Tamsin, Elin), buy/sell/contracts, eight commissions, merchant titles up to Master Merchant |
 | Skills and progression | ✔ | Four activity tracks; Crafting rank 2 adds a harvest charge |
 | NPC dialogue, chapters, relic ending | ✔ | Wayfinder Lantern opens the ruins; the Heart of Bracken ends the adventure with a permanent bonus |
-| Save / load | ✔ | Save format 3, F5/F9; versions 1 and 2 import without rewriting the original |
+| Save / load | ✔ | Save format 3, **K**/**L**; versions 1 and 2 import without rewriting the original |
 | Full-screen FTXUI interface | ◐ | Title screen, HUD, panels, resize handling, wrapped quit prompt |
 | DSA Inspector (`X` / `F2`) | ◐ | Eight live views (Recipe BST, ingredient hash, inventory list, action stack, event queue, regional graph, tile graph + BFS, skills and economy) |
 | Classic ASCII mode | ✔ | `--classic`; no FTXUI needed |
@@ -29,7 +29,7 @@ Status legend: ✔ covered by automated tests in this repository; ◐ implemente
 
 ## Controls
 
-See [docs/CONTROLS.md](docs/CONTROLS.md). Short version: `WASD` move, `E` gather, `T` talk, `B` market, `I/J/H/C` inventory/journal/history/craft, `M` map, `X`/`F2` DSA Inspector, `F5`/`F9` save/load, `?` help, `Q` or `Esc` quit prompt.
+See [docs/CONTROLS.md](docs/CONTROLS.md). Short version: `WASD` move, `E` gather, `T` talk, `B` market, `I/J/H/C` inventory/journal/history/craft, `M` map, `X`/`F2` DSA Inspector, `K`/`L` save/load, `?` help, `Q` or `Esc` quit prompt.
 
 ## Dependencies
 
@@ -108,7 +108,7 @@ Automated tests do not measure first-time enjoyment or the intended 30–60 minu
 |---|---|
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Layers and module responsibilities |
 | [docs/DSA_GUIDE.md](docs/DSA_GUIDE.md) | Manual structures and algorithms (with a verification addendum) |
-| [docs/TESTING.md](docs/TESTING.md) | Test results and limits (with a consolidation addendum) |
+| [docs/TESTING.md](docs/TESTING.md) | Test results and limits (with a consolidation addendum and the December 16 K/L shortcut update) |
 | [docs/CONTROLS.md](docs/CONTROLS.md) | All keys and panels |
 | [docs/WINDOWS_RELEASE.md](docs/WINDOWS_RELEASE.md) | Windows notes |
 | [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) | FTXUI and other notices |

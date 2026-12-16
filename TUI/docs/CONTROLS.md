@@ -2,7 +2,7 @@
 
 Taken from the authors' original README and checked against the running program where noted. The full-screen edition needs a real interactive terminal (at least 60×24 is usable, 120×35 shows the full layout).
 
-**Verified by the Linux pseudo-terminal run (21 checks):** `Enter` (title), `?`, `X`, `F2`, `M`, `I`, `J`, `W`, `B`, `Up/Down`, `Enter`/`Y` (trade confirm), `Tab`, `Esc`, `T`, `E`, `C`, `F5`, `F9`, `Q`/`N`/`Y` (quit prompt), terminal resize. Other keys are as documented by the authors.
+**Verified by interactive pseudo-terminal runs:** `Enter` (title), `?`, `X`, `F2`, `M`, `I`, `J`, `W`, `B`, `Up/Down`, `Enter`/`Y` (trade confirm), `Tab`, `Esc`, `T`, `E`, `C`, `K`, `L`, `Q`/`N`/`Y` (quit prompt), terminal resize. Other keys are as documented by the authors.
 
 ## World
 
@@ -43,7 +43,7 @@ Accepts up to four ingredient records. **F** reviews the draft and **Y** submits
 
 ## Saving
 
-**F5** saves and **F9** loads `saves/genesis-terminal.genesis` in the directory the game was launched from.
+**K** saves and **L** loads `saves/genesis-terminal.genesis` in the directory the game was launched from. Both are case-insensitive plain letter keys. The former function-key shortcuts were replaced because IDE terminals can intercept function keys for their own commands; K/L were verified in the VS Code integrated terminal on Windows and in a Windows pseudo-console.
 
 ## Command-line options
 

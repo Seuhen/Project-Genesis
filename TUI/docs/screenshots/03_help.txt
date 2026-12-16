@@ -15,7 +15,7 @@ Chapter: I. The Newcomer | Position: 16,10 | Seed: 42
 ║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⚒ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ☻ ⋅ ⋅ ⋅ ⧉ ⧉ ⊡ ⧉ ⧉ ⧉ ⋅ ⋅ ║  I: inventory and equipment | J: recipe journal          ║
 ║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⁕ ⋯ ⁂ ▴ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ║  Tab in the journal: resource field guide                ║
 ║   → ⋯ ⋯ ⋯ ⊡ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ♙ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ║  H: action history | C: crafting                         ║
-║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ✿ ⬥ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ║  F5: save | F9: load | ?: help                           ║
+║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋯ ✿ ⬥ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⋅ ⋅ ║  K: save | L: load | ?: help                             ║
 ║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⊡ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⊡ ⧉ ⧉ ⧉ ⋅ ⋅ ║  Arrows or Page Up/Down: browse                          ║
 ║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ║  Tab: world/sidebar focus or market tab                  ║
 ║   ⋅ ⋅ ⋅ ⋅ ░ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ⋅ ⋯ ⋅ ⋅ ⋅ ⧉ ⧉ ⧉ ⧉ ⧉ ⧉ ⋅ ⋅ ║  Esc: back | Q: confirm quit                             ║

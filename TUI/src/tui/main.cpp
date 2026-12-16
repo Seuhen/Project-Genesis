@@ -214,7 +214,7 @@ TitleResult title_screen(bool save_available, std::string& notice)
                     result = TitleResult::Continue;
                     app.Exit();
                 } else {
-                    notice = "No save yet. Choose New adventure and press F5 to save.";
+                    notice = "No save yet. Choose New adventure and press K to save.";
                 }
             } else {
                 result = TitleResult::Quit;
@@ -379,24 +379,27 @@ void run(std::unique_ptr<game::Game>& game, const Options& options, std::string 
         const auto mode = layout.mode;
         const int rows = panel_body_rows(layout);
 
-        if (event == ftxui::Event::F5) {
-            const auto status = persistence::save(*game, save_slot());
-            state.notice = save_status_text(status) + (status == persistence::SaveStatus::Ok
-                ? " to " + save_slot().string() : ".");
-            return true;
-        }
-        if (event == ftxui::Event::F9) {
-            std::string notice;
-            auto loaded = load_adventure(notice);
-            if (loaded) {
-                game = std::move(loaded);
-                state.panel = PanelState{};
-                state.focus = Focus::World;
-                state.show_route = false;
-                state.route.length = 0;
+        if (event.is_character() && event.character().size() == 1) {
+            const auto action = save_load_action(event.character().front());
+            if (action == SaveLoadAction::Save) {
+                const auto status = persistence::save(*game, save_slot());
+                state.notice = save_status_text(status) + (status == persistence::SaveStatus::Ok
+                    ? " to " + save_slot().string() : ".");
+                return true;
             }
-            state.notice = notice;
-            return true;
+            if (action == SaveLoadAction::Load) {
+                std::string notice;
+                auto loaded = load_adventure(notice);
+                if (loaded) {
+                    game = std::move(loaded);
+                    state.panel = PanelState{};
+                    state.focus = Focus::World;
+                    state.show_route = false;
+                    state.route.length = 0;
+                }
+                state.notice = notice;
+                return true;
+            }
         }
 
         if (event.is_mouse()) {

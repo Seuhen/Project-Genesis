@@ -215,7 +215,7 @@ def main():
     try:
         c.wait_for("Academic Edition 2.0"); c.wait_for("New adventure"); snap("01_title"); check("title screen")
         c.key("\r"); c.wait_for("Talk to Mira"); c.wait_for("Coins: 30"); snap("02_campaign_hud"); check("campaign HUD, 30 coins")
-        c.key("?"); c.wait_for("talk or inspect"); snap("03_help"); c.key("\x1b"); check("help panel")
+        c.key("?"); c.wait_for("talk or inspect"); c.wait_for("K: save | L: load"); snap("03_help"); c.key("\x1b"); check("help panel")
         c.key("x"); c.wait_for("DSA Inspector"); c.wait_for("Recipe BST"); snap("04_inspector_first"); check("DSA Inspector via X")
         for index, name in enumerate(("05_inspector_row2", "06_inspector_row3", "07_inspector_row4"), start=2):
             c.key("\x1b[B"); snap(name)
@@ -235,7 +235,7 @@ def main():
         c.key("j"); c.wait_for("Known recipe journal"); c.key("\t"); c.wait_for("Field guide | recorded resources")
         c.wait_for("Recorded 1 of 11 resource species."); snap("15_field_guide"); c.key("\x1b"); check("journal field guide")
         c.key("c"); c.pump(0.4); snap("16_crafting"); c.key("\x1b")
-        c.key("\x1b[15~", delay=0.8); c.wait_for("Saved to"); check("F5 save message")
+        c.key("k", delay=0.8); c.wait_for("Saved to"); check("K save message")
         slot = run_dir / "saves" / "genesis-terminal.genesis"
         require(slot.exists(), "save slot written")
         saved = slot.read_text(encoding="ascii")
@@ -253,13 +253,14 @@ def main():
         check("resize to minimum / back")
         c.key("q"); c.wait_for("Quit Genesis"); c.key("y")
         require(c.wait_exit() == 0, "clean exit status 0"); check("confirmed quit exits 0")
-        # Continue + F9 reload from the same directory.
+        # Continue + L reload from the same directory.
         c.close()
         c = Console(executable, run_dir, 42)
         c.wait_for("Continue saved adventure"); snap("20_title_with_save")
         c.key("\x1b[B", "\r"); c.wait_for("Coins: 24"); snap("21_continued"); check("Continue restores 24 coins")
-        c.key("\x1b[20~", delay=0.8)  # F9
-        c.pump(0.5); check("F9 reload accepted")
+        c.key("s", delay=0.6); c.wait_for("Turn 3")
+        c.key("l", delay=0.8)  # L reloads the turn-2 save.
+        c.wait_for("at turn 2."); check("L reload restores turn 2")
         c.key("q"); c.wait_for("Quit Genesis"); c.key("y"); require(c.wait_exit() == 0, "second session exits 0")
         check("second session exits 0")
         print(f"ALL {len(results)} CHECKS PASSED")

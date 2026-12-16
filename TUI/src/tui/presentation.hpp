@@ -45,6 +45,9 @@ Command character_command(char key);
 Command active_command(Command command, LayoutMode mode, Focus focus);
 std::optional<game::Direction> movement_direction(Command command);
 
+enum class SaveLoadAction { None, Save, Load };
+SaveLoadAction save_load_action(char key);
+
 struct Rgb {
     std::uint8_t red, green, blue;
 };

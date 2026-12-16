@@ -38,7 +38,7 @@ Verification legend: **T** = covered by automated tests in that version; **S** =
 | Combat | Absent | Yes: Slime and Wolf enemies, weapons, armour (S) |
 | Day/night, weather | Absent | Yes (S) |
 | Housing / "establish a home" | Absent (furniture exists as a trade good only) | Absent (an inn for resting) |
-| Save / load | One slot, format 3, F5/F9 (T) | Multi-slot with metadata, autosave, delete (T) |
+| Save / load | One slot, format 3, K/L (T) | Multi-slot with metadata, autosave, delete (T) |
 | In-game DSA Inspector | 8 views (S) | List, graph, BST, hash, queue views (S) |
 | Mouse / click control | Optional terminal mouse tracking | Click-to-act, drag-and-drop hotbar |
 

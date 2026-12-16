@@ -74,6 +74,16 @@ void test_input(TestChecks& checks)
     checks.expect(character_command('c') == Command::None && character_command('j') == Command::None
                       && character_command('i') == Command::None && character_command('h') == Command::None,
                   "panel shortcuts are separate from world commands");
+    checks.expect(save_load_action('k') == SaveLoadAction::Save && save_load_action('K') == SaveLoadAction::Save
+                      && save_load_action('l') == SaveLoadAction::Load && save_load_action('L') == SaveLoadAction::Load,
+                  "K and L are case-insensitive save and load shortcuts");
+    for (const char bound : {'w', 'a', 's', 'd', 'e', 't', 'g', 'r', 'u', 'q', 'i', 'j', 'h', 'c', 'm', 'b', 'x',
+                             'f', 'y', 'n'}) {
+        checks.expect(save_load_action(bound) == SaveLoadAction::None,
+                      "save and load shortcuts do not collide with existing letter commands");
+    }
+    checks.expect(character_command('k') == Command::None && character_command('l') == Command::None,
+                  "save and load shortcuts are not world commands");
     for (const auto command : {Command::Gather, Command::Wait}) {
         checks.expect(active_command(command, LayoutMode::Wide, Focus::Panel) == Command::None,
                       "focused sidebar swallows turn-advancing actions");
