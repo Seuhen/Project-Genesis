@@ -1,14 +1,18 @@
+
 # Final verification
 
-What was actually verified in the consolidation run, what was not, and where the evidence is. Anything not listed as verified should be treated as **unverified**.
+What was actually verified during the consolidation run, what was verified afterward, what was not, and where the evidence is. The distinction between the original consolidation run and later author testing is important. Anything not listed as verified should be treated as **unverified**.
 
 ## 1. How the verification was done
 
-The finished repository was copied to a clean directory (as if freshly extracted from the source ZIP), and everything below was run **from scratch in that copy**: configure, build, test, run. The Windows release executables come from the same copy.
+The finished repository was copied to a clean directory (as if freshly extracted from the source ZIP), and the consolidation checks below were run **from scratch in that copy**: configure, build, test, and run.
+
+The Linux results and Windows cross-build results in this document refer to that consolidation run. The Windows release packages were also manually launched and tested by the authors afterward, on a Windows machine. That later testing is documented separately in Section 3.3.
 
 | | |
 |---|---|
-| Date | 10–13 December 2026 (container clock) |
+| Consolidation run date | 10–13 December 2026 (container clock) |
+| Later Windows testing | Performed by the authors after the consolidation run |
 | Host | Linux x86-64 container, single CPU core, no GPU |
 | Compiler | GCC 13.3.0 (native); MinGW-w64 GCC 13 `posix` (cross) |
 | Build tools | CMake 4.5.1, Ninja 1.13.2 |
@@ -27,10 +31,10 @@ The finished repository was copied to a clean directory (as if freshly extracted
 | Variant build | **Pass**: classic-only (`GENESIS_CLASSIC_ONLY=ON`), 43 targets, 0 warnings, tests pass | **Pass**: tests only (`GENESIS_BUILD_GAME=OFF`), no Raylib, no network |
 | Runtime launch (Linux) | **Pass**: real full-screen binary in a pseudo-terminal, **21 of 21** scripted checks; classic mode with redirected input exits 0 | **Pass**: `--selftest` under Xvfb opened a window on llvmpipe, loaded both fonts, wrote 35 screenshots, exit 0 |
 | Asset loading | n/a (no assets) | **Pass** (both fonts from `assets/fonts/`; seen in the log) |
-| Save / load | **Pass**: F5 writes format 3 (file inspected: version, turn and coins correct); Continue restores 24 coins; F9 accepted; plus the persistence suite | **Pass** via the save/load and save-management test groups; not exercised through the UI |
+| Save / load | **Pass**: F5 writes format 3 (file inspected: version, turn and coins correct); Continue restores 24 coins; F9 accepted; plus the persistence suite | **Pass** via the save/load and save-management test groups; not exercised through the UI during the consolidation run |
 | Windows build (cross, MinGW-w64) | **Built**: 127 targets, 0 warnings; imports only `KERNEL32.dll`, `msvcrt.dll` | **Built**: 41 targets, 0 project warnings; imports `GDI32`, `KERNEL32`, `SHELL32`, `USER32`, `WINMM`, `msvcrt` |
-| Windows run | **Not verified** | **Not verified** |
-| Manual gameplay | **Not performed** | **Not performed** |
+| Windows release-package launch | **Pass**: authors later manually launched and tested the supplied Windows release package | **Pass**: authors later manually launched and tested the supplied Windows release package |
+| Manual gameplay | **Briefly tested** by the authors after consolidation; not a complete campaign playthrough | **Briefly tested** by the authors after consolidation; not a complete campaign playthrough |
 
 ## 3. Details and evidence
 
@@ -45,27 +49,29 @@ The finished repository was copied to a clean directory (as if freshly extracted
 
 * **Build and tests:** the test executable reports "371 checks passed, 0 failed".
 * **Launch:** the run log showed the llvmpipe renderer and both font files loading. The process exited 0 and wrote the 35 PNGs that appear in `GUI/docs/screenshots/run-2026-12-10/`.
-* **What the launch does not prove:** that real-time input feels right, that performance is acceptable on real hardware, or anything about Windows.
+* **What the launch does not prove:** that real-time input feels right, that performance is acceptable on real hardware, or anything about Windows during the consolidation run.
 
 ### 3.3 Windows executables
 
-* Built with `tools/cross/mingw-w64-x86_64.cmake` (static C++ runtime and winpthread). Import tables checked with `objdump -p`, so no MinGW runtime DLLs are required; the GUI loads `opengl32.dll` from the graphics driver at run time.
-* **They were never executed.** There was no Windows host, and the Wine package in the container aborted at start-up, even for `cmd /c echo`, including its own `wineserver`, so this is an environment fault and says nothing about the executables.
-* They use Ubuntu's `msvcrt`-based MinGW-w64, not the authors' MSYS2 UCRT64.
-* Release ZIPs include a `self_check` folder with the Windows test executable and a batch file, so the recipient can verify the build in about a second.
+* **Consolidation cross-build:** both Windows executables were built with `tools/cross/mingw-w64-x86_64.cmake` (static C++ runtime and winpthread). Import tables were checked with `objdump -p`, so no MinGW runtime DLLs are required; the GUI loads `opengl32.dll` from the graphics driver at run time.
+* **Execution during the consolidation run:** the cross-compiled executables were **not executed during that run**. There was no Windows host, and the Wine package in the container aborted at start-up, even for `cmd /c echo`, including its own `wineserver`. This was an environment fault and says nothing about the executables.
+* **Later author testing on Windows:** after the consolidation run, the authors manually launched both supplied Windows release packages using their batch files. Both the TUI and GUI launched successfully and were briefly played. This confirms that the supplied release packages were runnable in the authors' Windows environment.
+* **Scope of the later testing:** this was a manual check of the supplied release packages, not a repeat of the Linux consolidation procedure, a fresh Windows build of the repository, or an exhaustive compatibility test across different Windows machines and configurations. It also does not establish that every possible gameplay path or the full campaign was tested.
+* The cross-builds used Ubuntu's `msvcrt`-based MinGW-w64, not the authors' MSYS2 UCRT64 toolchain.
+* Release ZIPs include a `self_check` folder with the Windows test executable and a batch file, so the recipient can run the included check.
 
 ## 4. Historical claims vs. this run
 
-| Historical claim (authors' documents) | Status here |
+| Historical claim (authors' documents) | Status |
 |---|---|
-| TUI Release build with GCC 16.2.0 | Not reproduced (different compiler). A GCC 13.3 build works after one fix |
+| TUI Release build with GCC 16.2.0 | Not reproduced during consolidation (different compiler). A GCC 13.3 build works after one fix |
 | TUI: 19 test suites pass | **Re-verified** (19/19) |
-| TUI: Windows terminal smoke test | Not re-run (no Windows). A Linux pseudo-terminal equivalent passes 21/21 |
+| TUI: Windows terminal smoke test | Not re-run during consolidation. A Linux pseudo-terminal equivalent passes 21/21. The supplied Windows TUI release package was launched and briefly tested by the authors afterward |
 | TUI: separate classic-only build, save/load verified | **Re-verified** on Linux |
 | TUI: 127 targets (full), 43 (classic) | **Matches** |
 | GUI: 371 checks pass | **Re-verified** (371/371) |
-| GUI: builds and runs on Windows MSYS2 UCRT64 | Not re-run |
-| GUI: graphical features (art, menus, DSA Inspector) | Shown working in the screenshot tour; not asserted by tests |
+| GUI: builds and runs on Windows MSYS2 UCRT64 | Not reproduced as part of the consolidation run. The supplied Windows GUI release package was launched and briefly tested by the authors afterward |
+| GUI: graphical features (art, menus, DSA Inspector) | Shown working in the screenshot tour; not asserted by automated tests |
 
 ## 5. Known weaknesses and test-quality notes
 
@@ -74,8 +80,11 @@ The finished repository was copied to a clean directory (as if freshly extracted
 * No timing, memory or performance measurements exist for either version.
 * The TUI's binary search over offers is tested but not reachable from gameplay.
 * The figures visible in screenshots (33 of 53 hash slots, 42 BST nodes, and so on) are from seed 42 at the start of a new game and will differ in other states.
+* The later Windows checks were manual launch and brief gameplay checks. They were not exhaustive compatibility, performance, or full-campaign tests.
 
 ## 6. Reproducing this
+
+The following commands reproduce the Linux consolidation checks. They do not reproduce the later manual Windows release-package testing.
 
 ```bash
 # TUI
@@ -95,6 +104,18 @@ cmake -S TUI -B build-tui-win -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCH
 
 ## 7. What a reader may and may not conclude
 
-You **may** say: both implementations build from this repository on Linux; the TUI passes 19 suites and a 21-check scripted run of the real program; the GUI passes 371 checks and launches and renders under a virtual display; Windows executables for both were compiled and import-checked.
+You **may** say:
 
-You **may not** say: that the Windows executables run, that either game was played through, that performance or balance was tested, or that the original, unmodified TUI source builds with GCC 13.
+* Both implementations build from the consolidated repository on Linux.
+* The TUI passes 19 automated test suites and a 21-check scripted run of the real program in a Linux pseudo-terminal.
+* The GUI passes 371 automated checks and launches and renders under a virtual display.
+* Windows executables for both implementations were cross-compiled and import-checked during consolidation.
+* The supplied Windows release packages for both implementations were subsequently launched and briefly tested by the authors on Windows.
+
+You **may not** say:
+
+* That Windows compatibility has been verified across different machines, Windows versions, or configurations.
+* That the repository was freshly built and fully tested on Windows as part of the consolidation run.
+* That either game was played through from beginning to end.
+* That performance or game balance was comprehensively tested.
+* That the original, unmodified TUI source builds with GCC 13.
